@@ -9,7 +9,7 @@
 
   <meta
     name="description"
-    content="Research on the operando structural evolution of PVDF-HFP polymer electrolytes in lithium batteries by Yeeun Lee."
+    content="Co-solvent processing, ion transport and operando SAXS/WAXS of PVDF-HFP/succinonitrile polymer electrolytes by Yeeun Lee."
   >
 
   <link rel="stylesheet" href="style.css">
@@ -90,17 +90,36 @@
         PVDF-HFP/Succinonitrile Polymer Electrolytes
       </h1>
 
+      <p class="preprint-link">
+        Preprint:
+        <a href="https://doi.org/10.26434/chemrxiv.15013102/v1" target="_blank" rel="noopener">
+          ChemRxiv (2026), DOI: 10.26434/chemrxiv.15013102/v1
+        </a>
+      </p>
+
+    </section>
+
+
+    <section class="research-overview-text polymer-summary">
+      <p>
+        Succinonitrile (SN)-plasticized PVDF-HFP electrolytes are attractive
+        for lithium-metal batteries, but their properties depend strongly on
+        how the membranes are processed. This study uses DMF/THF co-solvents
+        to control the microstructure of PVDF-HFP/SN/LiTFSI quasi-solid
+        polymer electrolytes, and follows the membranes during lithium
+        plating and stripping by operando SAXS/WAXS.
+      </p>
     </section>
 
 
 
     <!-- =========================
-         1. Membrane fabrication
+         1. Membrane fabrication and microstructure
     ========================== -->
 
     <section class="polymer-part">
 
-      <h2>Membrane Fabrication</h2>
+      <h2>Membrane Fabrication and Microstructure</h2>
 
       <figure class="research-detail-figure polymer-detail-figure">
         <img
@@ -111,58 +130,36 @@
 
       <div class="research-overview-text">
         <p>
-          PVDF-HFP is dissolved in DMF, and succinonitrile (SN) and LiTFSI in
-          DMF or a DMF/THF mixture, both at 45 °C. The two solutions are mixed
-          to give three casting co-solvents, DMF only (D10), DMF:THF 7:3 (D7T3)
-          and DMF:THF 5:5 (D5T5). The membranes are made by solution casting,
-          kept for 12 h in Ar and then dried under stepwise vacuum
-          (300 → 10 mbar, ≤ 45 °C). The result
-          is a free-standing polymer membrane that is punched into discs and
-          assembled into coin cells.
-        </p>
-        <p>
-          The co-solvent is visible by eye: the DMF-cast D10 membrane forms an
-          opaque white film, and the film becomes increasingly translucent as
-          THF is added (D5T5).
+          PVDF-HFP is dissolved in DMF, and a solution of SN and LiTFSI in
+          DMF (D10, D7T3) or THF (D5T5) is added. THF is added last to reach DMF:THF ratios of 10:0 (D10), 7:3 (D7T3) and
+          5:5 (D5T5). The solutions are cast, kept in the Ar glovebox
+          overnight and dried at 45 °C under stepwise vacuum, giving
+          freestanding membranes that are punched into discs for coin cells.
+          The DMF-cast D10 membrane is opaque white, and the film becomes
+          increasingly translucent as THF is added.
         </p>
       </div>
 
-    </section>
-
-
-
-    <!-- =========================
-         2. Electrochemical characterization
-    ========================== -->
-
-    <section class="polymer-part">
-
-      <h2>Electrochemical Characterization</h2>
-
       <figure class="research-detail-figure polymer-detail-figure">
         <img
-          src="images/polymer-electrochem.png"
-          alt="Arrhenius plot of ionic conductivity, ionic versus electronic conductivity, linear sweep voltammetry, Li|Cu cyclic voltammetry and Li|Li cycling"
+          src="images/polymer-sem.png"
+          alt="SEM images of the top surfaces of the D10, D7T3 and D5T5 membranes"
         >
+        <figcaption class="figure-caption">
+          SEM images of the top surfaces (2000×).
+        </figcaption>
       </figure>
 
       <div class="research-overview-text">
         <p>
-          The ionic conductivity of SS|SS cells follows Arrhenius behaviour
-          between 30 and 70 °C, with activation energies of 0.37 eV (D10),
-          0.33 eV (D7T3) and 0.27 eV (D5T5). DC polarization gives an electronic
-          conductivity of about 10<sup>−10</sup> S cm<sup>−1</sup>, five to six
-          orders of magnitude below the ionic conductivity, so the membranes
-          conduct lithium ions but block electrons. Linear sweep voltammetry
-          (Li|SS) shows oxidation starting at about 4.35–4.38 V vs
-          Li<sup>+</sup>/Li.
-        </p>
-        <p>
-          Cyclic voltammetry of Li|Cu cells between 0 and 2.5 V follows SEI
-          formation on Cu, and between −0.5 and 2.5 V lithium plating and
-          stripping, for all three membranes. Li|Li cells cycle at
-          0.1 mA cm<sup>−2</sup> for 200 h with nearly identical overpotentials
-          for D10 and D5T5.
+          All three membranes consist of interconnected polymer-rich strands
+          separated by open areas. With increasing THF fraction, the strands
+          become thinner and the open areas fewer and smaller, and
+          cross-sections show the same trend through the bulk of the membrane.
+          THF (b.p. 66 °C) evaporates much faster than DMF (153 °C), so the
+          polymer-rich phase of a THF-rich film solidifies earlier and has less
+          time to coarsen. The intermediate D7T3 film is the least uniform on
+          the mesoscale.
         </p>
       </div>
 
@@ -171,7 +168,105 @@
 
 
     <!-- =========================
-         3. Operando SAXS/WAXS
+         2. Ion transport and mechanical properties
+    ========================== -->
+
+    <section class="polymer-part">
+
+      <h2>Ion Transport and Mechanical Properties</h2>
+
+      <figure class="research-detail-figure polymer-detail-figure fig-narrow">
+        <img
+          src="images/polymer-transport.png"
+          alt="Nyquist plots, Arrhenius plots, room-temperature ionic conductivity and activation energy of D10, D7T3 and D5T5"
+        >
+        <figcaption class="figure-caption">
+          (a) Nyquist plots of SS‖SS cells, (b) Arrhenius plots (30–70 °C),
+          (c) median room-temperature conductivity and (d) median activation
+          energy; error bars: interquartile range.
+        </figcaption>
+      </figure>
+
+      <div class="research-overview-text">
+        <p>
+          The ionic conductivity is measured in SS‖SS cells without any added
+          liquid electrolyte. The median room-temperature conductivity
+          increases from 1.5 × 10<sup>−4</sup> (D10) to
+          2.2 × 10<sup>−4</sup> (D7T3) and 3.8 × 10<sup>−4</sup> S cm<sup>−1</sup>
+          (D5T5), and the spread between cells becomes smaller as the THF
+          fraction increases. The activation energy decreases from 0.33 to 0.29
+          and 0.26 eV, and the electronic conductivity is below
+          10<sup>−10</sup> S cm<sup>−1</sup> for all membranes. The finer and
+          denser network of D5T5 distributes the conducting SN–LiTFSI phase
+          more uniformly and provides more continuous pathways for
+          Li<sup>+</sup>.
+        </p>
+      </div>
+
+      <figure class="research-detail-figure polymer-detail-figure fig-narrow">
+        <img
+          src="images/polymer-mechanics.png"
+          alt="TGA curves and tensile test results of D10, D7T3 and D5T5"
+        >
+        <figcaption class="figure-caption">
+          (a) TGA curves (5 °C min<sup>−1</sup>, Ar), (b) stress–strain curves,
+          (c) tensile strength, (d) elongation at break and (e) Young’s modulus.
+        </figcaption>
+      </figure>
+
+      <div class="research-overview-text">
+        <p>
+          TGA shows a similar amount of residual volatiles, most likely DMF and
+          absorbed water, in all three membranes, so the differences in
+          conductivity are not explained by residual solvent. D5T5 is also the
+          most ductile membrane, with an elongation at break of 123%.
+        </p>
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         3. Li electrochemistry
+    ========================== -->
+
+    <section class="polymer-part">
+
+      <h2>Lithium Plating/Stripping and Electrochemical Stability</h2>
+
+      <figure class="research-detail-figure polymer-detail-figure">
+        <img
+          src="images/polymer-li.png"
+          alt="Cyclic voltammetry of Li‖Cu cells, linear sweep voltammetry of Li‖SS cells and Li‖Li cycling for 500 h"
+        >
+        <figcaption class="figure-caption">
+          (a) CV of Li‖Cu cells between 0 and 2.5 V and (b) between −0.5 and
+          2.5 V, (c) LSV of Li‖SS cells and (d) Li‖Li cells at
+          0.1 mA cm<sup>−2</sup> up to 500 h.
+        </figcaption>
+      </figure>
+
+      <div class="research-overview-text">
+        <p>
+          In Li‖Cu cells, an interphase forms on Cu by reduction between 0 and
+          2.5 V, and when the range is extended to −0.5 V, Li is plated below
+          0 V and stripped at 0.3–0.4 V for all membranes. The Coulombic
+          efficiency of these cycles is about 30–50%, so part of the plated Li
+          is consumed by side reactions with SN and residual solvent. Oxidation
+          starts at 4.41–4.47 V vs Li/Li<sup>+</sup>, independent of the
+          co-solvent ratio. Symmetric Li‖Li cells with D10 and D5T5 cycle at
+          0.1 mA cm<sup>−2</sup> for 500 h without short circuit, and their
+          overpotential is dominated by the Li/membrane interface.
+        </p>
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         4. Operando SAXS/WAXS
     ========================== -->
 
     <section class="polymer-part">
@@ -180,17 +275,42 @@
 
       <figure class="research-detail-figure polymer-detail-figure">
         <img
-          src="images/polymer-operando.png"
-          alt="KWS-X laboratory SAXS/WAXS instrument and scattering data"
+          src="images/polymer-operando-photo.jpg"
+          alt="Operando measurement at the KWS-X SAXS/WAXS laboratory instrument and labelled overview of the instrument"
         >
+        <figcaption class="figure-caption">
+          Operando measurement at the KWS-X SAXS/WAXS laboratory instrument
+          (JCNS, MLZ) (left) and layout of the instrument (right).
+        </figcaption>
+      </figure>
+
+      <figure class="research-detail-figure polymer-detail-figure fig-narrow">
+        <img
+          src="images/polymer-operando-waxs.png"
+          alt="Schematic of the operando measurement with a Kapton-window Li‖Cu coin cell and the PVDF-HFP reflection of D10, D7T3 and D5T5 during cyclic voltammetry"
+        >
+        <figcaption class="figure-caption">
+          (a) Operando measurement with a Kapton-window Li‖Cu coin cell.
+          (b–d) PVDF-HFP reflection of D10, D7T3 and D5T5 during cyclic
+          voltammetry between −0.5 and 2.5 V at 25 °C, with the cell potential
+          on the left.
+        </figcaption>
       </figure>
 
       <div class="research-overview-text">
         <p>
-          At the KWS-X laboratory SAXS/WAXS instrument, window coin cells are
-          cycled in the X-ray beam to follow how the crystallinity and lamellar
-          spacing of the membrane, and the lithium deposits, change during
-          plating and stripping (in progress).
+          Kapton-window Li‖Cu coin cells are cycled by cyclic voltammetry in
+          the X-ray beam at 25 and 50 °C, and a pattern is recorded every
+          160 s. The PVDF-HFP reflection at q = 1.41 Å<sup>−1</sup> keeps its
+          intensity and position during Li plating and stripping in all three
+          membranes; in the D5T5 cell its integrated area varies by less than
+          ±2% over all frames at both temperatures, and the crystallites do not
+          melt at 50 °C. No reflections of crystalline LiF, Li<sub>2</sub>O,
+          Li<sub>2</sub>CO<sub>3</sub>, LiOH or Li<sub>3</sub>N appear, so the
+          interphase is amorphous, nanocrystalline or too thin to be detected.
+          The PVDF-HFP crystallites therefore act as a structurally stable
+          scaffold, while Li<sup>+</sup> moves mainly through the SN–LiTFSI
+          phase.
         </p>
       </div>
 
@@ -215,7 +335,7 @@
             <li>PVDF-HFP / LiTFSI / Succinonitrile</li>
             <li>DMF and DMF:THF Co-Solvent Casting</li>
             <li>Stepwise Vacuum Drying</li>
-            <li>Coin-Cell and Window-Cell Assembly</li>
+            <li>Coin-Cell and Kapton-Window Cell Assembly</li>
           </ul>
         </div>
 
@@ -223,10 +343,10 @@
           <div class="method-icon">🔬</div>
           <h3>Structural &amp; Operando Characterization</h3>
           <ul>
-            <li>SAXS / WAXS</li>
             <li>Operando SAXS/WAXS</li>
             <li>SEM</li>
             <li>TGA / DSC</li>
+            <li>Tensile Testing</li>
           </ul>
         </div>
 
@@ -234,11 +354,11 @@
           <div class="method-icon">⚡</div>
           <h3>Electrochemical Analysis</h3>
           <ul>
-            <li>Impedance Spectroscopy (σ, σ(T))</li>
+            <li>Impedance Spectroscopy (σ, E<sub>a</sub>)</li>
             <li>DC Polarization (Electronic Conductivity)</li>
             <li>Linear Sweep Voltammetry</li>
-            <li>Li|Cu Cyclic Voltammetry</li>
-            <li>Li|Li Cycling, Transference Number</li>
+            <li>Li‖Cu Cyclic Voltammetry, Coulombic Efficiency</li>
+            <li>Li‖Li Cycling, Transference Number</li>
           </ul>
         </div>
 
@@ -257,30 +377,34 @@
       <div class="related-work-header">
         <h2>Related Work</h2>
         <div class="related-work-note">
-          † Co-first author &nbsp;&nbsp;&nbsp; * Corresponding author
+          † First/co-first author &nbsp;&nbsp;&nbsp; * Corresponding author
         </div>
       </div>
 
       <div class="related-work-list">
 
         <div class="related-work-row">
-          <div class="related-work-type">MANUSCRIPT</div>
+          <div class="related-work-type">PREPRINT</div>
           <div class="related-work-content">
-            <strong>Y. Lee</strong>, B. Wu<sup>*</sup>.
-            “Operando Investigation of Structural and Interfacial Evolution in
-            PVDF-HFP/Succinonitrile Polymer Electrolytes.”
-            <em>In preparation.</em>
+            <strong>Y. Lee</strong><sup>†</sup>, H. Luo, H. Gai, A. Kriele,
+            J. Michalska-Walkowiak, B. Wu<sup>*</sup>.
+            “Co-solvent tuning of phase separation and microstructure in
+            PVDF-HFP/succinonitrile electrolytes: thermal evolution and operando
+            structural stability.”
+            <em>ChemRxiv</em> (2026).
+            <a href="https://doi.org/10.26434/chemrxiv.15013102/v1" target="_blank" rel="noopener">DOI: 10.26434/chemrxiv.15013102/v1</a>
           </div>
         </div>
 
         <div class="related-work-row">
           <div class="related-work-type">CONFERENCE</div>
           <div class="related-work-content">
-            <strong>Y. Lee</strong>, A. Bharati, B. Wu<sup>*</sup>.
-            “Operando Structural Evolution of PVDF-HFP Polymer Electrolytes in
-            Lithium Batteries.”
-            <em>7th International Energy Storage Materials Conference</em>,
-            Dresden, Germany, Sep 20–23, 2026.
+            <strong>Y. Lee</strong>, B. Wu<sup>*</sup>.
+            “Co-Solvent-Engineered PVDF-HFP/Succinonitrile Quasi-Solid
+            Electrolytes: Linking Residual Solvent and Nanostructure to Li
+            Deposition via Operando SAXS/WAXS.”
+            <em>MLZ User Meeting 2026</em>,
+            Munich, Germany, Dec 2–3, 2026.
           </div>
         </div>
 
@@ -299,12 +423,11 @@
         <div class="related-work-row">
           <div class="related-work-type">CONFERENCE</div>
           <div class="related-work-content">
-            <strong>Y. Lee</strong>, B. Wu<sup>*</sup>.
-            “Co-Solvent-Engineered PVDF-HFP/Succinonitrile Quasi-Solid
-            Electrolytes: Linking Residual Solvent and Nanostructure to Li
-            Deposition via Operando SAXS/WAXS.”
-            <em>MLZ User Meeting 2026</em>,
-            Munich, Germany, Dec 2–3, 2026.
+            <strong>Y. Lee</strong>, A. Bharati, B. Wu<sup>*</sup>.
+            “Operando Structural Evolution of PVDF-HFP Polymer Electrolytes in
+            Lithium Batteries.”
+            <em>7th International Energy Storage Materials Conference</em>,
+            Dresden, Germany, Sep 20–23, 2026.
           </div>
         </div>
 

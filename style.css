@@ -1584,3 +1584,72 @@ strong {
 .polymer-part .polymer-detail-figure {
   margin: 0 0 16px !important;
 }
+
+
+/* ===============================
+   UPDATES 2026-12 (preprint, CV)
+================================ */
+
+.preprint-link {
+  margin: 0 auto;
+
+  color: #777777;
+
+  font-size: 14px;
+  line-height: 1.5;
+
+  text-align: center;
+}
+
+.preprint-link a,
+.related-work-content a,
+.publication-list a {
+  color: #1772d0;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.preprint-link a:hover,
+.related-work-content a:hover,
+.publication-list a:hover,
+.entry-links a:hover {
+  text-decoration: underline;
+}
+
+.polymer-summary {
+  padding-top: 0;
+}
+
+.polymer-detail-figure.fig-narrow img {
+  max-width: 760px !important;
+}
+
+.entry-links {
+  margin-top: 8px;
+
+  font-size: 14px;
+}
+
+.entry-links a {
+  color: #1772d0;
+  text-decoration: none;
+}
+
+.timeline-role {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #aaaaaa;
+
+  font-size: 12.5px;
+  line-height: 1.35;
+}
+
+.experience-content > p:not(.experience-project) + .experience-project {
+  margin-top: 12px;
+}
+
+.awards-subtitle {
+  margin-top: 34px;
+}
