@@ -95,49 +95,150 @@
 
 
 <!-- =========================
-     Main Figure
+     Overview
 ========================== -->
 
-<section class="research-detail-figure mlmd-detail-figure">
-
-  <img
-    src="images/mlmd-detail.png"
-    alt="Machine-learning molecular dynamics and vibrational analysis workflow"
-  >
-
-</section>
+    <section class="research-overview-text">
+      <p>
+        How does a molecule respond to a short terahertz (THz) pulse, or to a
+        constant electric field? This project answers both questions with
+        molecular dynamics driven by pretrained MACE machine-learning models
+        for the energy and the dipole moment. It follows the response of
+        gas-phase methanol and water mode by mode after a THz pulse, and
+        through the IR spectrum in a static field, with liquid water as a
+        test against earlier work.
+      </p>
+    </section>
 
 
 
     <!-- =========================
-         Overview
+         1. Field coupling
     ========================== -->
 
-    <section class="research-overview-text">
+    <section class="polymer-part">
 
-  <p>
-    This study uses machine-learning molecular dynamics to investigate
-    molecular motion and vibrational response under external electric fields.
-    Molecular-dynamics trajectories were generated under different electric-field
-    conditions using pretrained MACE machine-learning interatomic potentials
-    in a Linux and Slurm-based HPC environment. The trajectories were analyzed
-    using Python to track time-dependent atomic and molecular motion and dipole
-    response, as well as changes in vibrational energy for individual normal modes.
-  </p>
+      <h2>Field Coupling to Machine-Learned Models</h2>
 
-  <p>
-    External electric fields altered the vibrational response of molecular bonds,
-    and these field-dependent changes were analyzed through IR spectra calculated
-    from the simulated dipole time series. Power spectra and normal-mode-resolved
-    vibrational energies were further examined to investigate vibrational behavior,
-    anharmonic coupling, and energy-transfer pathways. The machine-learning
-    molecular-dynamics results were compared with DFT reference calculations
-    and experimental results to evaluate the physical trends reproduced by the
-    model and its range of applicability.
-  </p>
+      <figure class="research-detail-figure polymer-detail-figure">
+        <img
+          src="images/mlmd-coupling.png"
+          alt="A molecule in an electric field, the MACE potential and MACE dipole model, the field-coupled energy and force, and the simulated systems"
+        >
+      </figure>
 
-</section>
+      <div class="research-overview-text">
+        <p>
+          The energy and forces come from a pretrained MACE interatomic
+          potential and the dipole moment from a MACE dipole model. Neither
+          model was trained with a field; the field is coupled to the
+          molecule afterwards through the machine-learned dipole.
+        </p>
+        <p>
+          The systems are gas-phase methanol and water, and liquid water.
+          All simulations run on a GPU cluster with Slurm.
+        </p>
+      </div>
 
+    </section>
+
+
+
+    <!-- =========================
+         2. THz pulse
+    ========================== -->
+
+    <section class="polymer-part">
+
+      <h2>THz Pulse: Where Does the Energy Go?</h2>
+
+      <figure class="research-detail-figure polymer-detail-figure">
+        <img
+          src="images/mlmd-pulse.png"
+          alt="Single-cycle THz pulse and the energy gained by each normal mode of methanol against time, with the rotational energy below"
+        >
+      </figure>
+
+      <div class="research-overview-text">
+        <p>
+          A single-cycle THz pulse hits a methanol molecule at room
+          temperature, and the motion after the pulse is projected on the
+          normal modes of the molecule. The map shows the energy gained by
+          each mode against time (NVE, averaged over many starting points;
+          colour relative to the largest value), and the panel below shows
+          the energy of the molecular rotation.
+        </p>
+        <p>
+          First results for methanol suggest that most of the pulse energy
+          goes into the rotation of the molecule. The mode-resolved analysis
+          is being refined, and pulses of different length are tested to
+          reach specific vibrations (in progress).
+        </p>
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         3. Static field IR
+    ========================== -->
+
+    <section class="polymer-part">
+
+      <h2>Static Field: Field-Dependent IR Spectra</h2>
+
+      <figure class="research-detail-figure polymer-detail-figure">
+        <img
+          src="images/mlmd-ir.png"
+          alt="Protocol of the constant-field runs and IR spectra of gas-phase methanol and water at 0 to 0.4 V per angstrom"
+        >
+      </figure>
+
+      <div class="research-overview-text">
+        <p>
+          A constant field is switched on and kept on. After equilibration in
+          the field, the dipole moment is recorded and the IR spectrum is
+          calculated from it, averaged over many runs for each field
+          strength.
+        </p>
+        <p>
+          With increasing field, the C–H stretch of methanol and the bending
+          mode of water shift to higher wavenumbers (blue shift), and the O–H
+          stretches shift to lower wavenumbers (red shift).
+        </p>
+      </div>
+
+    </section>
+
+
+
+    <!-- =========================
+         4. Liquid water
+    ========================== -->
+
+    <section class="polymer-part">
+
+      <h2>Liquid Water: Testing the ML Dipole</h2>
+
+      <figure class="research-detail-figure polymer-detail-figure mlmd-narrow-figure">
+        <img
+          src="images/mlmd-liquid.png"
+          alt="IR spectra of liquid water at 0 to 0.5 V per angstrom showing a blue shift of the libration and a red shift of the O–H stretch"
+        >
+      </figure>
+
+      <div class="research-overview-text">
+        <p>
+          In liquid water the libration band shifts to the blue and the O–H
+          stretch to the red, the same trends reported in earlier work with a
+          model trained only for water. The general MACE models reproduce
+          these trends, and the comparison shows where the machine-learned
+          dipole response can still be improved.
+        </p>
+      </div>
+
+    </section>
 
 
 
@@ -151,119 +252,37 @@
 
   <div class="methods-grid">
 
-
-    <!-- 1 -->
     <div class="method-block">
-
-      <div class="method-icon">
-        ⚛️
-      </div>
-
-      <h3>Atomistic Simulation</h3>
-
+      <div class="method-icon">⚛️</div>
+      <h3>Field-Driven MD</h3>
       <ul>
-        <li>Pretrained MACE Interatomic Potential</li>
-        <li>External Electric-Field MD</li>
-        <li>Linux / Slurm HPC Environment</li>
+        <li>Pretrained MACE Potentials and Dipole Models</li>
+        <li>Static Fields and Single-Cycle THz Pulses</li>
+        <li>Linux / Slurm GPU Cluster</li>
       </ul>
-
     </div>
 
-
-    <!-- 2 -->
     <div class="method-block">
-
       <div class="method-icon method-icon-svg">
-
-        <svg
-          viewBox="0 0 64 64"
-          aria-hidden="true"
-        >
-          <path
-            d="M6 34
-               H14
-               L19 25
-               L25 44
-               L31 15
-               L38 47
-               L44 26
-               L49 34
-               H58"
-          />
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M6 34 H14 L19 25 L25 44 L31 15 L38 47 L44 26 L49 34 H58" />
         </svg>
-
       </div>
-
       <h3>Vibrational &amp; Spectral Analysis</h3>
-
       <ul>
-        <li>Dipole Response &amp; IR Spectral Analysis</li>
-        <li>Normal-Mode Vibrational Energy Analysis</li>
+        <li>Normal-Mode-Resolved Energies</li>
+        <li>IR Spectra from the Dipole Time Series</li>
       </ul>
-
     </div>
 
-
-    <!-- 3 -->
     <div class="method-block">
-
-      <div class="method-icon method-icon-svg">
-
-        <svg
-          viewBox="0 0 64 64"
-          aria-hidden="true"
-        >
-
-          <!-- Document -->
-          <path
-            d="M18 9
-               H39
-               L49 19
-               V48
-               H18
-               Z"
-          />
-
-          <!-- Folded corner -->
-          <path
-            d="M39 9
-               V19
-               H49"
-          />
-
-          <!-- Document lines -->
-          <path d="M25 28 H40" />
-          <path d="M25 35 H36" />
-
-          <!-- Validation check -->
-          <circle
-            cx="45"
-            cy="44"
-            r="10"
-            class="validation-circle"
-          />
-
-          <path
-            d="M40 44
-               L44 48
-               L51 39"
-            class="validation-check"
-          />
-
-        </svg>
-
-      </div>
-
-      <h3>Reference Comparison</h3>
-
+      <div class="method-icon">📊</div>
+      <h3>Validation</h3>
       <ul>
-        <li>DFT Reference Calculations</li>
-        <li>ML-MD / DFT Comparison</li>
-        <li>Comparison with Experimental Results</li>
+        <li>Comparison with Published Results</li>
+        <li>Consistency Checks of the Trajectories</li>
       </ul>
-
     </div>
-
 
   </div>
 

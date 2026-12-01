@@ -1653,3 +1653,13 @@ strong {
 .awards-subtitle {
   margin-top: 34px;
 }
+
+
+/* =========================================
+   ML-MD page: narrower single figure
+========================================= */
+
+.polymer-detail-figure.mlmd-narrow-figure img {
+  width: 100% !important;
+  max-width: 560px !important;
+}
